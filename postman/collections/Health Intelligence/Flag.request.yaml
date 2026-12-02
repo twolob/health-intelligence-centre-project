@@ -1,0 +1,16 @@
+$kind: http-request
+name: Flag
+order: 1000
+url: http://localhost:5000/flag
+method: POST
+headers:
+  Content-Type: application/json
+body:
+  type: json
+  content: |-
+    {
+      "district": "Freetown",
+      "indicator": "ANC visits total",
+      "period": "202501",
+      "reason": "Unexpected increase"
+    }
