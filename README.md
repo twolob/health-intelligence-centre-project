@@ -133,7 +133,7 @@ The dashboard selects an indicator, shows district values for the most recently
 completed month, and marks completeness at or above 80% as on track. The
 dashboard uses live API data and displays an actionable empty state before the
 first extraction. The screenshot deliverable is `task3/dashboard.png`; it was
-captured using isolated synthetic preview data, not from the DHIS2 demo.
+captured from the local running UI, fetching from the DHIS2 demo API.
 
 ![HIC district reporting dashboard](task3/dashboard.png)
 
